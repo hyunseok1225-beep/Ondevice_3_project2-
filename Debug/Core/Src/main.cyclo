@@ -1,0 +1,5 @@
+../Core/Src/main.c:78:5:main	1
+../Core/Src/main.c:132:6:SystemClock_Config	3
+../Core/Src/main.c:175:6:DebugPrint	1
+../Core/Src/main.c:180:9:checkAnyCallExists	5
+../Core/Src/main.c:196:6:Error_Handler	1

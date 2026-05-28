@@ -1,0 +1,4 @@
+../Core/Src/led.c:11:6:Eco_LED_On	8	static
+../Core/Src/led.c:17:6:Eco_LED_Off	8	static
+../Core/Src/led.c:23:6:Eco_LED_Toggle	8	static
+../Core/Src/led.c:28:6:processEcoMode	16	static

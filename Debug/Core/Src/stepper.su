@@ -1,0 +1,11 @@
+../Core/Src/stepper.c:31:6:stepperSpeed	24	static
+../Core/Src/stepper.c:43:6:elevator_homing	8	static
+../Core/Src/stepper.c:63:6:emergencyStop	16	static
+../Core/Src/stepper.c:76:6:requestCarCall	16	static
+../Core/Src/stepper.c:77:6:requestHallUp	16	static
+../Core/Src/stepper.c:78:6:requestHallDown	16	static
+../Core/Src/stepper.c:80:9:getCurrentApproxFloor	4	static
+../Core/Src/stepper.c:87:9:getNextTargetFloor	24	static
+../Core/Src/stepper.c:104:6:startElevatorIfNeeded	24	static
+../Core/Src/stepper.c:122:6:HAL_TIM_PeriodElapsedCallback	24	static
+../Core/Src/stepper.c:177:6:handleElevatorButtons	16	static
